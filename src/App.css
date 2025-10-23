@@ -1,38 +1,147 @@
-.App {
-  text-align: center;
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lexend:wght@100..900&display=swap');
+
+
+:root{
+  --tstbck: background-color 0.3s ease;
+  --borda: 1px solid #09ff00;
+  --fdhv: #97969688;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+main,body{
+  background-color: #efefef;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+header{
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  background-image:linear-gradient(to right, #0986CA, #044364);
+  padding: 10px 0 10px 0;
+}
+
+.containerHeader{
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+  width: 90%;
+}
+
+.cardLogo{
+  display: flex;
+  border-radius:10px;
+  transition: var(--tstbck);
+  padding: 5px 10px 5px 10px;
+}
+
+.cardLogo:hover{
+  background-color: var(--fdhv);
+  cursor: pointer;
+}
+
+#logo{
+  height: 40px;
+}
+
+.cardLogo h3{
+  font-size: 30px;
   color: white;
+  text-shadow: 2px 2px 5px rgba(134, 134, 134, 0.534);
+  font-family: 'Kanit';
+  transition: var(--tstbck);
+  height: 40px;
+  line-height: 40px;
+  padding: 0 0 0 5px;
+  letter-spacing: 4px;
+  
 }
 
-.App-link {
-  color: #61dafb;
+.cardMenu{
+  display: flex;
+  gap: 60px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.cardMenu button, .buttonLin{
+  border-radius: 10px;
+  padding: 5px 10px 5px 10px;
+  font-size: 16px;
+  letter-spacing: 1px;
+  font-family: 'Lexend';
+  font-weight: 300;
+  transition: background-color 0.3s ease;
+}
+
+.buttonLin{
+  border: none;
+  color: white;
+  background: transparent;
+  position: relative;
+}
+
+.buttonLin:after{
+  position: absolute;
+  content: '';
+  height: 2px;
+  width: 0%;
+  background-color: white;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  transition: width 0.4s ease-in-out;
+}
+
+.cardLogin{
+  display: flex;
+  gap: 10px;
+}
+
+#buttonLogin{
+  border: 1px solid #ffffff;
+  background-color: #ffffff;
+  font-weight: 550;
+  color: #044364;
+  transition: background-color 0.3s ease;
+}
+
+#buttonCadastro{
+  border: 1px solid #0986CA;
+  color: white;
+  background-color: #0986CA;
+  transition: background-color 0.3s ease;
+}
+
+.cardMenu button:hover{
+  cursor: pointer;
+}
+
+.cardMenu button:hover::after{
+  width: 100%;
+}
+
+#buttonLogin:hover{
+  background-color: rgb(184, 184, 184);
+}
+
+#buttonCadastro:hover{
+  background-color: #095781;
+}
+
+.buttonTrp{
+  padding: 5px 10px 5px 10px;
+  border: 1px solid white;
+  color:white;
+  background-color: transparent;
+  font-family: 'Lexend';
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.buttonTrp:hover{
+  background-color: var(--fdhv);
+  cursor: pointer;
 }
